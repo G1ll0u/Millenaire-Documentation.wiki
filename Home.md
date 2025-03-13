@@ -1,5 +1,4 @@
-# Millenaire-documentation
-## WIP documentation about our good old Millénaire 1.12.2 mod
+# Millenaire-documentation [WIP]
 
 This documentation is mainly focused on controlled villages and custom controlled villages.
 

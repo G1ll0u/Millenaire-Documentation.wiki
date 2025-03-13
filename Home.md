@@ -21,19 +21,19 @@ Millénaire is an old Minecraft mod that adds villages and reputation or quests 
 
 There are normal villages, controlled villages and custom controlled villages :
 
-## Default villages
+### Default villages
 It generates when you discover the world, you can interact with it by doing quests and trading. They will need resources to build new buildings or upgrade existing ones. 
 
-## Controlled villages
+### Controlled villages
 When your reputation is high enough for a specific culture, you will be able, when talking to the boss of this culture village, to request to be a chief of this culture. Being a chief allows you to create controlled villages where YOU are the boss. 
 
 Controlled village is simply a village that you generate where you want by using the wand of creation on a golden block. There will be no chief villager because YOU are the chgief and you can order villagers to create buildings at specific places with your wand.
 
-## Custom controlled villages
+### Custom controlled villages
 
 Custom controlled villages are normal villages but it lets you create a custom village centre (townhall). It makes you spawn 3 male and 3 female teenagers, that will grow up in the houses you assign to them that you built yourself or ordered them to build.
 
-## Introduction to how Millénaire cultures work
+### Cultures
 The principle of millénaire is that you have cultures :
 **byzantines**  **indian**  **inuits**  **japanese**  **mayan**  **norman**  **seljuk**
 
@@ -47,9 +47,9 @@ Every villagers have goals here are some :
 
 Their housing :
 **armoury bakery quarry**      <-- Normal buildings
-**custom_farm custom_akery**   <-- Custom buildings
+**custom_farm custom_bakery**   <-- Custom buildings
 
-You can play with all these aspects by simply manipulating txt files.
+You can play with all these aspects by simply manipulating txt files hereafter :
 
 ## Files and directory structure
 ### Deployment
@@ -65,7 +65,7 @@ Do not edit any of these txt files except these [future link]
 It's here that you will add things !
 in '/mods/millénaire-custom/mods', you can create folders and each folder will be loaded by Millénaire as an add-on. 
 
-## Files and directory structures with some explanations
+### Files and directory structures with some explanations
 Here is the directory tree of /mods/millénaire with simple explanations :
 
 ```
@@ -115,6 +115,7 @@ Here is the directory tree of /mods/millénaire with simple explanations :
 The help folder contains a lot of things, use it.
 
 
+***
 
 
 ## world deployment
@@ -142,5 +143,6 @@ __________________________________________________
 ___________________________________________________
 ```
 ### Tips
+* Use NBTEdit to edit thigs that you can't read in txt.
 * If you edit anything inside this, please make sure the world isn't running. 
 * Editing things here doesn't necessitate to restart the game. just leave the world and join back. (or restart the server)

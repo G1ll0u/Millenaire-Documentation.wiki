@@ -142,6 +142,6 @@ __________________________________________________
 ___________________________________________________
 ```
 ### Tips
-* Use NBTEdit to edit thigs that you can't read in txt.
+* Use NBTEdit to edit things that you can't read in txt.
 * If you edit anything inside this, please make sure the world isn't running. 
 * Editing things here doesn't necessitate to restart the game. just leave the world and join back. (or restart the server)

@@ -2,16 +2,17 @@
 
 This documentation is mainly focused on controlled villages and custom controlled villages.
 
-## Who should I read that ?
+## Who should read that ?
 People that already know Millénaire and want to customize it.
 
 ## Why you do that bro ?
 Because that's my favorite mod of all times.
 I'm not a developer, I just take advantage of how good this mod is made because every file that helps customize the mod are simple plain text files.
+
 You can do all sort of customization like :
-Create or edit goals that are followed by villagers (like harvest wood)
-Create or edit entire cultures
-Create new villagers
+- Create or edit goals that are followed by villagers (like harvest wood or cook food)
+- Create or edit entire cultures
+- Create new villagers
 
 By the way, check out my addon that tweaks existing cultures: https://github.com/G1ll0u/Millenaire-fixes/
 
